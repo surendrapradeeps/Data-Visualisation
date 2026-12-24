@@ -43,3 +43,6 @@ Run:
 
 python -m nbconvert --to html Task_3.ipynb
 
+## Submission Status
+
+Task 3 project submitted for review through a GitHub Pull Request.
